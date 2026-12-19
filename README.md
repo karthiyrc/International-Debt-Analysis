@@ -69,7 +69,7 @@ https://drive.google.com/file/d/1ifFcQ5Y_yQh-bf1t51-pZ9f-IWvarpLA/view?usp=shari
 - Matplotlib, Seaborn
 - SQL
 - Power BI
-- Streamlit
+
 
 
 **Project Domain:** Financial Analytics | Data Analytics | Business Intelligence
